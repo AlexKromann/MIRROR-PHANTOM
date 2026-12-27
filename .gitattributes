@@ -1,0 +1,2 @@
+# Preserve exact frozen bytes across checkouts; protocol and evidence hashes depend on them.
+* -text
